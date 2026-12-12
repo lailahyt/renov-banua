@@ -1,0 +1,69 @@
+.portofolio {
+    padding: 96px 6%;
+}
+
+.portofolio h2 {
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.kartu {
+    background: var(--abu);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.pasangan {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+}
+
+.pasangan figure {
+    position: relative;
+}
+
+.pasangan img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pasangan figcaption {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--slate);
+    color: var(--putih);
+    font-size: 13px;
+}
+
+.info {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.info h3 {
+    color: var(--navy);
+}
+
+.lokasi {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    .portofolio h2 {
+        font-size: 26px;
+    }
+}

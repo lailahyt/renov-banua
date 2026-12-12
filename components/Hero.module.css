@@ -1,0 +1,57 @@
+.hero {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 100px 6% 60px;
+    color: var(--putih);
+    background:
+        linear-gradient(90deg, rgba(30, 58, 138, 0.92), rgba(30, 58, 138, 0.25)),
+        url("/hero.jpg") right center / cover,
+        var(--navy);
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 640px;
+}
+
+.aksi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.utama,
+.kedua {
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.utama {
+    background: var(--amber);
+    color: var(--slate);
+}
+
+.utama:hover {
+    background: var(--oranye);
+}
+
+.kedua {
+    border: 2px solid var(--putih);
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .aksi {
+        flex-direction: column;
+    }
+}
